@@ -1,4 +1,3 @@
-# Instrumentos
 ## Metrel MI 2092
 Es un analizador de calidad de energía que puede ser operado a baterías o a tensión de red. El cargador de baterías está integrado en el instrumento, por lo tanto solo es necesario conectarlo a la red mediante el cable de alimentación provisto, para verificar el nivel de batería se debe girar la perilla, ubicada a la derecha del panel frontal, hacia la posición CONFIG. Antes de realizar una medición se debe elegir y configurar el método de medicion:
 
