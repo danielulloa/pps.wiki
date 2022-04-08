@@ -20,6 +20,12 @@ Las borneras no están identificadas, por lo tanto es fundamental contar con el 
 
 El motor que se utilizó para las pruebas tiene las siguientes características:
 
+| ASEA   | mot   | 3~50      |
+|--------|-------|-----------|
+| MKE7   |       | N1782497  |
+| 0.37kW | 0.5HP | 1390r/min |
+| 380V   | Y     | 1A        |
+
 Por lo tanto debe conectarse en estrella.
 
 El panel de control externo consta de un pulsador con retención para marcha y parada del motor, un switch rotativo para elegir el sentido de giro, un ojo de buey para indicar la marcha del motor, un potenciómetro para ajustar la referencia de frecuencia del variador.
